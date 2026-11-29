@@ -11547,7 +11547,7 @@
       "instanceId": "widget_1795329303017_2",
       "widgetId": "terminal-info",
       "position": {
-        "x": 294,
+        "x": 288,
         "y": 106
       },
       "size": {
@@ -11747,7 +11747,7 @@
   "templateId": "terminal",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1795850945786_n7f80",
-    "updatedAt": "2026-11-28T07:29:09.311Z"
+    "revision": "rev_1795913885197_z2mrh",
+    "updatedAt": "2026-11-29T00:58:07.911Z"
   }
 }
