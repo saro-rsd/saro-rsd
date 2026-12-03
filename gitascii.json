@@ -11626,12 +11626,15 @@
           "css",
           "nodejs",
           "python",
-          "cpp",
           "java",
           "js",
           "mysql",
           "php",
-          "bootstrap"
+          "bootstrap",
+          "py",
+          "cs",
+          "github",
+          "vscode"
         ],
         "animationType": "slide-left",
         "animationPreviewKey": 2,
@@ -11748,7 +11751,7 @@
   "templateId": "terminal",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1796285831360_yzffm",
-    "updatedAt": "2026-12-03T08:17:15.661Z"
+    "revision": "rev_1796286087952_d13ii",
+    "updatedAt": "2026-12-03T08:21:31.913Z"
   }
 }
