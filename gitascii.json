@@ -11630,7 +11630,8 @@
           "java",
           "js",
           "mysql",
-          "php"
+          "php",
+          "bootstrap"
         ],
         "animationType": "slide-left",
         "animationPreviewKey": 2,
@@ -11747,7 +11748,7 @@
   "templateId": "terminal",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1795913885197_z2mrh",
-    "updatedAt": "2026-11-29T00:58:07.911Z"
+    "revision": "rev_1796285831360_yzffm",
+    "updatedAt": "2026-12-03T08:17:15.661Z"
   }
 }
