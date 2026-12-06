@@ -14,7 +14,7 @@
   <a href="mailto:sarosharashmika385@gmail.com">
     <img src="https://raw.githubusercontent.com/saro-rsd/saro-rsd/main/assets/btn-gmail.svg" alt="Gmail" />
   </a>
-  <a href="https://github.com/saro-rsd">
+  <a href="https://saro-rsd.github.io/Personal-Portfolio/">
     <img src="https://raw.githubusercontent.com/saro-rsd/saro-rsd/main/assets/btn-portfolio.svg" alt="Portfolio / Web" />
   </a>
 </p>
