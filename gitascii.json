@@ -11573,7 +11573,8 @@
         "animationPreviewKey": 1,
         "animationDuration": 2000,
         "animationDelay": 2000,
-        "animationEasing": "linear"
+        "animationEasing": "linear",
+        "showWebsite": true
       },
       "locked": false,
       "visible": true,
@@ -11751,7 +11752,7 @@
   "templateId": "terminal",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1796286087952_d13ii",
-    "updatedAt": "2026-12-03T08:21:31.913Z"
+    "revision": "rev_1796582969674_c5h9p",
+    "updatedAt": "2026-12-06T18:49:33.570Z"
   }
 }
